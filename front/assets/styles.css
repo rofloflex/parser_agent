@@ -1,0 +1,66 @@
+/* Центровка всего приложения */
+.gradio-container {
+  max-width: 1200px !important;
+  margin: auto;
+}
+
+/* Шапка */
+.header { text-align: center; padding: 18px 10px 8px; }
+.sub { text-align: center; opacity: .75; margin-top: -6px; margin-bottom: 10px; }
+
+/* Крупная кнопка "Назад" */
+.bigbtn button {
+  height: 58px !important;
+  border-radius: 14px !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+}
+
+/* Панели */
+.panel {
+  border: 1px solid rgba(0,0,0,.10);
+  border-radius: 16px;
+  padding: 14px;
+  background: rgba(255,255,255,.65);
+}
+
+/* Выравнивание кнопки назад вправо */
+.back-right {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+/* ВАЖНО: чтобы flex-колонки не "выпирали" из-за контента */
+#left_col, #right_col { min-width: 0; }
+
+/* ВАЖНО: прижать колонки в ряду к верху (фикс "съезда" левой части) */
+#parsers_main_row { align-items: flex-start !important; }
+#left_col {
+  align-self: flex-start !important;
+  justify-content: flex-start !important;
+}
+
+/* README не должен ломать сетку */
+#readme_view {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Код/таблицы: горизонтальный скролл вместо разъезда */
+#readme_view pre,
+#readme_view table {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* Таблицы блочными — чтобы скролл работал стабильно */
+#readme_view table { display: block; }
+
+/* Картинки в пределах колонки */
+#readme_view img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
